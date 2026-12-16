@@ -461,6 +461,19 @@ document.addEventListener('DOMContentLoaded', function () {
         },
         {
             category: "jeux",
+            title: "Salomon",
+            subtitle: "Visual novel narratif",
+            description: "Visual novel en équipe de quatre, alternant dialogues, enquête et procès",
+            media: [
+                { type: 'youtube', id: 'H3zczMm_-w0' }
+            ],
+            details: {
+                role: "Lead Développeur, Développeur Gameplay",
+                tools: "Unity"
+            }
+        },
+        {
+            category: "jeux",
             title: "Puissance 4",
             subtitle: "Workshop Vibecoding",
             description: "Jeu de Puissance 4 en HTML, CSS et JavaScript avec modes IA, deux joueurs et Tetris",
@@ -560,6 +573,7 @@ document.addEventListener('DOMContentLoaded', function () {
         const projectOrder = [
             "Alone In The Dark",
             "Shovel Oven",
+            "Projet Narratif",
             "Guimi Peanuts",
             "DiskGame",
             "Underground - Unreal Week",
@@ -621,7 +635,11 @@ document.addEventListener('DOMContentLoaded', function () {
                     window.scrollTo(scrollLeft, scrollTop);
                 });
             });
-            projectLink.style.backgroundImage = `url('${projet.image}')`;
+            if (projet.image) {
+                projectLink.style.backgroundImage = `url('${projet.image}')`;
+            } else {
+                projectLink.style.backgroundColor = '#172d55';
+            }
 
             const projectDetails = featured
                 ? `<h3 class="project-card-subtitle">${projet.details.tools}</h3>`
