@@ -464,8 +464,14 @@ document.addEventListener('DOMContentLoaded', function () {
             title: "Salomon",
             subtitle: "Visual novel narratif",
             description: "Visual novel en équipe de quatre, alternant dialogues, enquête et procès",
+            image: "img/Salomon/PageSteamShop.png",
             media: [
-                { type: 'youtube', id: 'H3zczMm_-w0' }
+                { type: 'youtube', id: 'H3zczMm_-w0' },
+                { type: 'image', src: 'img/Salomon/PageSteamShop.png' },
+                { type: 'image', src: 'img/Salomon/EnquetePhase.jpg' },
+                { type: 'image', src: 'img/Salomon/DialogPhase.jpg' },
+                { type: 'image', src: 'img/Salomon/ProcesPhase.jpg' },
+                { type: 'youtube', id: 'hMF0qWqrzJo' }
             ],
             details: {
                 role: "Lead Développeur, Développeur Gameplay",
@@ -574,6 +580,7 @@ document.addEventListener('DOMContentLoaded', function () {
             "Alone In The Dark",
             "Shovel Oven",
             "Projet Narratif",
+            "Salomon",
             "Guimi Peanuts",
             "DiskGame",
             "Underground - Unreal Week",
