@@ -565,6 +565,19 @@ document.addEventListener('DOMContentLoaded', function () {
                 role: "Programmeur gameplay, équipe de 2",
                 tools: "Unreal Engine"
             }
+        },
+        {
+            category: "jeux",
+            title: "Audience virtuelle réactive",
+            subtitle: "Prototype Unity",
+            description: "Modèle d'une foule de PNJ réagissant collectivement au rythme musical et présentant des variations comportementales individuelles",
+            media: [
+                { type: 'youtube', id: '4eEnMX7tNew' }
+            ],
+            details: {
+                role: "Développeur Gameplay",
+                tools: "Unity"
+            }
         }
     ];
 
@@ -596,7 +609,8 @@ document.addEventListener('DOMContentLoaded', function () {
             "Dashboard Énergie",
             "Lego FC Barcelone",
             "Texturing d'appartement",
-            "Vegeta 3D"
+            "Vegeta 3D",
+            "Audience virtuelle réactive"
         ];
 
         const orderProjects = projects => projectOrder
